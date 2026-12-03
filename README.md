@@ -1,0 +1,1 @@
+# hyprland_dashboard_generator
