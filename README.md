@@ -4,7 +4,7 @@ A lightweight Python tool to dynamically generate monitor configurations for [Hy
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 
 Make sure you have the following requirements met on your system:
 
@@ -14,7 +14,7 @@ Make sure you have the following requirements met on your system:
 
 ---
 
-## 🛠️ Installation & Setup
+## Installation & Setup
 
 ### 1. Download Script
 Place `generator.py` anywhere in your system (preferably inside `~/.config/hypr/`).
@@ -44,7 +44,7 @@ require("monitors")
 
 ---
 
-## 🚀 Usage
+## Usage
 
 Run the Python script to fetch the current setup via `hyprctl` and write the output:
 
