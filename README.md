@@ -62,7 +62,7 @@ hl.exec_cmd("python3 ~/.config/hypr/generator.py")
 
 ---
 
-## 🔍 How it Works
+## How it Works
 
 1. Queries current connected monitors using `hyprctl monitors -j`.
 2. Parses resolution, refresh rate, position offset, and scaling factor.
